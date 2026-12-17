@@ -9,7 +9,7 @@ contract Day2SecureVault{
         owner = msg.sender;
     }
 
-    function updateBalanca(uint256 _newBalance) public {
+    function updateBalance(uint256 _newBalance) public {
         require(msg.sender == owner,"ACCESS DENIED: You are not the owner");
         vaultBalance = _newBalance;
     }
