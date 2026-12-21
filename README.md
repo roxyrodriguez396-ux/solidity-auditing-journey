@@ -1,8 +1,6 @@
 # solidity-auditing-journey
 
-# 🛡️ 21-Day Solidity & Smart Contract Auditing Journey
-
-Welcome to my 21-day sprint to master **Solidity fundamentals** and build an **auditor/hacker mindset**. Every day includes writing contracts, breaking them in Remix IDE, and fixing the vulnerabilities.
+Welcome to my sprint to master **Solidity fundamentals** and build an **auditor/hacker mindset**. Every day includes writing contracts, breaking them in Remix IDE, and fixing the vulnerabilities.
 
 ---
 
